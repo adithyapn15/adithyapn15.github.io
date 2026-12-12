@@ -4,24 +4,34 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Publications - Adithya Pradeep Nair</title>
+
   <style>
     :root{
       --bg:#ffffff; --fg:#141414; --muted:#6b6b6b; --link:#a200ff;
       --card:#f6f6f6; --border:#eaeaea; --chip:#efeff4; --max:980px;
     }
+
     :root.dark{
       --bg:#0f0f12; --fg:#eaeaea; --muted:#a0a0a0; --link:#caa6ff;
       --card:#17171f; --border:#2a2a35; --chip:#23232e;
     }
 
     *{ box-sizing:border-box }
+
     body{
-      margin:0; background:var(--bg); color:var(--fg);
+      margin:0;
+      background:var(--bg);
+      color:var(--fg);
       font:16px/1.65 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
     }
-    a{ color:var(--link); text-decoration:none }
 
-    /* Fixed top nav (matches your index style) */
+    a{
+      color:var(--link);
+      text-decoration:none;
+    }
+
+    /* Fixed top navigation */
+
     .top{
       position:fixed;
       top:0; left:0;
@@ -34,12 +44,18 @@
       align-items:center;
       gap:28px;
       z-index:1000;
-      backdrop-filter: blur(10px);
+      backdrop-filter:blur(10px);
       flex-wrap:wrap;
       padding:0 12px;
     }
-    .top a{ font-size:18px; opacity:0.9 }
+
+    .top a{
+      font-size:18px;
+      opacity:0.9;
+    }
+
     .top a:hover{ opacity:1 }
+
     .toggle{
       border:1px solid var(--border);
       border-radius:999px;
@@ -53,13 +69,21 @@
     .container{
       max-width:var(--max);
       margin:0 auto;
-      padding:90px 24px 24px; /* space for fixed nav */
+      padding:90px 24px 24px;
     }
 
-    h1{ font-size:36px; margin:6px 0 2px }
-    .lead{ color:var(--muted); margin:0 0 22px }
+    h1{
+      font-size:36px;
+      margin:6px 0 2px;
+    }
 
-    /* publication cards */
+    .lead{
+      color:var(--muted);
+      margin:0 0 22px;
+    }
+
+    /* Publication cards */
+
     .pub{
       display:grid;
       grid-template-columns:130px 1fr 70px;
@@ -71,6 +95,7 @@
       padding:12px;
       margin:16px 0;
     }
+
     .thumb{
       width:130px;
       height:82px;
@@ -83,9 +108,16 @@
       color:var(--muted);
       font-size:14px;
     }
+
     .title{ font-weight:700 }
-    .meta{ font-size:14px; color:var(--muted) }
+
+    .meta{
+      font-size:14px;
+      color:var(--muted);
+    }
+
     .chips{ margin-top:6px }
+
     .chip{
       display:inline-block;
       background:var(--chip);
@@ -95,13 +127,19 @@
       font-size:12px;
       margin:0 8px 8px 0;
     }
+
     .year{
       color:var(--muted);
       font-size:28px;
       opacity:.55;
       justify-self:end;
     }
-    .back{ margin-top:10px; color:var(--muted); display:inline-block }
+
+    .back{
+      margin-top:10px;
+      color:var(--muted);
+      display:inline-block;
+    }
 
     @media (max-width:820px){
       .pub{ grid-template-columns:110px 1fr }
@@ -112,7 +150,9 @@
 </head>
 
 <body>
-  <!-- top nav -->
+
+  <!-- Top navigation -->
+
   <div class="top">
     <a href="index.html#about">About</a>
     <a href="index.html#experience">Experience</a>
@@ -123,172 +163,283 @@
   </div>
 
   <div class="container">
+
     <h1>Publications</h1>
+
     <p class="lead">
       Reverse chronological selection. Full list on
-      <a href="https://scholar.google.com/citations?user=7aQmxwcAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.
+      <a href="https://scholar.google.com/citations?user=7aQmxwcAAAAJ"
+         target="_blank" rel="noopener">Google Scholar</a>.
     </p>
 
     <div id="pub-list"></div>
 
     <a class="back" href="index.html#about">← Back to About</a>
+
   </div>
 
   <script>
-    /* ---------- Your publications (one object per paper) ---------- */
+
+    /* ---------- Publications ---------- */
+
     const pubs = [
-      /* === NEW: add these 3 papers (as requested) === */
+
+      /* ==================== 2026 ==================== */
+
       {
-        title: "From millimeters to microns: a hybrid strategy for reconfigurable liquid-crystal patterning",
-        authors: "Adithya Pradeep, Yunuen Montelongo, Junseok Ma, Zhiyu Xu, Tianxin Wang, Ji Qin, Camron Nourshargh, Martin Booth, Steve Elston, Stephen Morris",
-        venue: "Small Methods",
+        title: "Field-Programmable Topological Torons in Chiral Nematic Liquid Crystals",
+        authors: "Adithya Pradeep, Urban Mur, Ji Qin, Jonghyeon Ka, Waqas Kamal, Tianxin Wang, Junseok Ma, Steve J. Elston, Stephen M. Morris",
+        venue: "ACS Applied Materials & Interfaces 18(38), 52875–52890",
         year: 2026,
-        thumb: "/assets/HRpattern.jpeg",   // optional: add an image path later
+        thumb: "",   // Add toron graphical abstract image here
         links: {
           abs:   "",
           pdf:   "",
-          doi:   "",
+          doi:   "https://doi.org/10.1021/acsami.6c10672",
           html:  "",
           code:  "",
           bib:   "",
-          scholar: "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=From+millimeters+to+microns%3A+a+hybrid+strategy+for+reconfigurable+liquid%E2%80%90crystal+patterning&btnG="
-        }
-      },
-      {
-        title: "Gap-controlled photonic coupling in femtosecond laser-written waveguide interconnections",
-        authors: "Ji Qin, Yunuen Montelongo, Adithya Pradeep, Zhikai Pong, Steve J. Elston, Patrick S. Salter, Martin J. Booth",
-        venue: "Optica Continuum",
-        year: 2026,
-        thumb: "/assets/gap controlled.jpeg",   
-        links: {
-          abs:   "",
-          pdf:   "",
-          doi:   "",
-          html:  "",
-          code:  "",
-          bib:   "",
-          scholar: "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Gap-controlled+photonic+coupling+in+femtosecond+laser-written+waveguide+interconnections&btnG="
-        }
-      },
-      
-      {
-        title: "Termination Control Between Collinear Segments in 3D Laser-written Photonic Circuits",
-        authors: "Ji Qin, Yunuen Montelongo, Adithya Pradeep, Zhikai Pong, Zipei Song, Tianxin Wang, Stephen M. Morris, Steve J. Elston, Patrick S. Salter,Martin J. Booth ",
-        venue: "Laser Applications Conference (Optica), 2025",
-        year: 2025,
-        thumb: "/assets/Terminationcontrol.jpeg",   
-        links: {
-          abs:   "",
-          pdf:   "",
-          doi:   "",
-          html:  "",
-          code:  "",
-          bib:   "",
-          scholar: "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Termination+Control+Between+Collinear+Segments+in+3D+Laser-written+Photonic+Circuits&btnG="
+          scholar: "https://scholar.google.com/scholar?q=Field-Programmable+Topological+Torons+in+Chiral+Nematic+Liquid+Crystals"
         }
       },
 
-      /* === Existing list (kept) === */
       {
-        title: "Advanced Image-Integrated Smart Windows using Printed Electrochromic Polymer-Dispersed Liquid Crystal Droplets",
-        authors: "Jun-Seok Ma, Waqas Kamal, Adithya Pradeep, Alva J. Orr, Seung-Won Oh, Jin-Young Choi, Jinge Guo, Bradley Mee, Hyun-Woo Oh, Jae-Hwan Lee, Alfonso A. Castrejon-Pita, Steve J. Elston, Wook-Sung Kim, Stephen M. Morris",
-        venue: "Advanced Optical Materials",
-        year: 2025,
-        thumb: "/assets/AOMpaper.jpeg",
+        title: "Inkjet-Printed Cholesteric Liquid Crystal Pixels with Frequency-Addressable Optical Memory for Energy-Efficient Reflective Displays",
+        authors: "Jun-Seok Ma, Dongryul Lee, Hyun-Woo Oh, Gyungin Ryu, Jin-Young Choi, Seung-Won Oh, Jong-Hyun Ka, Adithya Pradeep, Jinge Guo, Sungjune Jung, Wook-Sung Kim",
+        venue: "ACS Applied Materials & Interfaces 18(12), 17929–17946",
+        year: 2026,
+        thumb: "",   // Add inkjet paper image here
         links: {
           abs:   "",
           pdf:   "",
-          doi:   "",
+          doi:   "https://doi.org/10.1021/acsami.6c02375",
           html:  "",
           code:  "",
           bib:   "",
-          scholar: "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Advanced+Image%E2%80%90Integrated+Smart+Windows+using+Printed+Electrochromic+Polymer%E2%80%90Dispersed+Liquid+Crystal+Droplets&btnG="
+          scholar: "https://scholar.google.com/scholar?q=Inkjet-Printed+Cholesteric+Liquid+Crystal+Pixels+with+Frequency-Addressable+Optical+Memory"
         }
       },
+
       {
-        title: "Operating Temperature Regulation in Push-Pull Azobenzene-Doped Liquid Crystal Light-Driven Devices using UV Absorber",
+        title: "From Millimeters to Microns: A Hybrid Strategy for Reconfigurable Liquid-Crystal Patterning",
+        authors: "Adithya Pradeep, Yunuen Montelongo, Jun-Seok Ma, Zhiyu Xu, Tianxin Wang, Ji Qin, Camron Nourshargh, Martin J. Booth, Steve J. Elston, Stephen M. Morris",
+        venue: "Small Methods 10(5), e01892",
+        year: 2026,
+        thumb: "/assets/HRpattern.jpeg",
+        links: {
+          abs:   "",
+          pdf:   "",
+          doi:   "https://doi.org/10.1002/smtd.202501892",
+          html:  "",
+          code:  "",
+          bib:   "",
+          scholar: "https://scholar.google.com/scholar?q=From+Millimeters+to+Microns+A+Hybrid+Strategy+for+Reconfigurable+Liquid-Crystal+Patterning"
+        }
+      },
+
+      {
+        title: "Gap-controlled photonic coupling in femtosecond laser-written waveguide interconnections",
+        authors: "Ji Qin, Yunuen Montelongo, Adithya Pradeep, Zhi Kai Pong, Steve J. Elston, Patrick S. Salter, Martin J. Booth",
+        venue: "Optics Continuum 5(2), 518–531",
+        year: 2026,
+        thumb: "/assets/gap controlled.jpeg",
+        links: {
+          abs:   "",
+          pdf:   "",
+          doi:   "https://doi.org/10.1364/OPTCON.585237",
+          html:  "",
+          code:  "",
+          bib:   "",
+          scholar: "https://scholar.google.com/scholar?q=Gap-controlled+photonic+coupling+in+femtosecond+laser-written+waveguide+interconnections"
+        }
+      },
+
+      {
+        title: "Operating temperature control in push-pull azobenzene-doped liquid crystal light-driven devices via a UV absorber",
         authors: "Jun-Seok Ma, Adithya Pradeep, Seung-Won Oh, Jae-Hwan Lee, Jin-Young Choi, Si-On Cha, Hyun-Woo Oh, Wook-Sung Kim",
-        venue: "Dyes and Pigments",
-        year: 2025,
+        venue: "Dyes and Pigments 244, 113145",
+        year: 2026,
         thumb: "/assets/Dyespaper.jpeg",
         links: {
           abs:   "",
           pdf:   "",
-          doi:   "",
+          doi:   "https://doi.org/10.1016/j.dyepig.2025.113145",
           html:  "",
           code:  "",
           bib:   "",
-          scholar: "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Operating+Temperature+Regulation+in+Push-Pull+Azobenzene-Doped+Liquid+Crystal+Light-Driven+Devices+using+UV+Absorber&btnG="
+          scholar: "https://scholar.google.com/scholar?q=Operating+temperature+control+in+push-pull+azobenzene-doped+liquid+crystal+light-driven+devices+via+a+UV+absorber"
         }
       },
+
+
+      /* ==================== 2025 ==================== */
+
       {
         title: "Locking Metastable Topological Domains in Nematic Liquid Crystal Pi Cells",
         authors: "Adithya Pradeep, Urban Mur, Jun-Seok Ma, Nathan Spiller, Yihan Jin, Waqas Kamal, Steve J. Elston, Stephen M. Morris",
-        venue: "Advanced Functional Materials",
+        venue: "Advanced Functional Materials 35(51), e12550",
         year: 2025,
         thumb: "/assets/AFMpaper.jpeg",
         links: {
           abs:   "",
           pdf:   "",
+          doi:   "https://doi.org/10.1002/adfm.202512550",
+          html:  "",
+          code:  "",
+          bib:   "",
+          scholar: "https://scholar.google.com/scholar?q=Locking+Metastable+Topological+Domains+in+Nematic+Liquid+Crystal+Pi+Cells"
+        }
+      },
+
+      {
+        title: "Advanced Image-Integrated Smart Windows using Printed Electrochromic Polymer-Dispersed Liquid Crystal Droplets",
+        authors: "Jun-Seok Ma, Waqas Kamal, Adithya Pradeep, Alva J. Orr, Seung-Won Oh, Jin-Young Choi, Jinge Guo, Bradley Mee, Hyun-Woo Oh, Jae-Hwan Lee, Alfonso A. Castrejon-Pita, Steve J. Elston, Wook-Sung Kim, Stephen M. Morris",
+        venue: "Advanced Optical Materials 13(31), e01586",
+        year: 2025,
+        thumb: "/assets/AOMpaper.jpeg",
+        links: {
+          abs:   "",
+          pdf:   "",
+          doi:   "https://doi.org/10.1002/adom.202501586",
+          html:  "",
+          code:  "",
+          bib:   "",
+          scholar: "https://scholar.google.com/scholar?q=Advanced+Image-Integrated+Smart+Windows+using+Printed+Electrochromic+Polymer-Dispersed+Liquid+Crystal+Droplets"
+        }
+      },
+
+      {
+        title: "Termination Control Between Collinear Segments in 3D Laser-written Photonic Circuits",
+        authors: "Ji Qin, Yunuen Montelongo, Adithya Pradeep, Zhikai Pong, Zipei Song, Tianxin Wang, Stephen M. Morris, Steve J. Elston, Patrick S. Salter, Martin J. Booth",
+        venue: "Laser Applications Conference (Optica), JW2A.5",
+        year: 2025,
+        thumb: "/assets/Terminationcontrol.jpeg",
+        links: {
+          abs:   "",
+          pdf:   "",
+          doi:   "https://doi.org/10.1364/ASSL.2025.JW2A.5",
+          html:  "",
+          code:  "",
+          bib:   "",
+          scholar: "https://scholar.google.com/scholar?q=Termination+Control+Between+Collinear+Segments+in+3D+Laser-written+Photonic+Circuits"
+        }
+      },
+
+      {
+        title: "Studies on Effective Operating Temperature Shifting in Push-Pull Azobenzene-Doped Liquid Crystal Light-Driven Devices",
+        authors: "J. Ma, Adithya Pradeep, S. W. Oh, J. H. Lee, J. Y. Choi, H. W. Oh, W. Kim",
+        venue: "SSRN 5269387 (Preprint)",
+        year: 2025,
+        thumb: "",
+        links: {
+          abs:   "",
+          pdf:   "",
           doi:   "",
           html:  "",
           code:  "",
           bib:   "",
-          scholar: "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Locking+Metastable+Topological+Domains+in+Nematic+Liquid+Crystal+Pi+Cells&btnG="
+          scholar: "https://scholar.google.com/scholar?q=Studies+on+Effective+Operating+Temperature+Shifting+in+Push-Pull+Azobenzene-Doped+Liquid+Crystal+Light-Driven+Devices"
         }
       },
+
+
+      /* ==================== 2024 ==================== */
+
       {
-        title: "Uniform Polycrystalline Si Films Obtained via the Fiber-laser-based Spot-Beam-Annealing Method",
-        authors: "Jayoung Park, Ruobing Song, Nikita Lisenko, Bonan Shen, Alexander Killips, Adithya P Nair, James S Im",
-        venue: "SID Symposium Digest of Technical Papers",
+        title: "Unravelling Topological Domains in a Nematic Liquid Crystal Pi Cell",
+        authors: "Adithya Pradeep, Nathan Spiller, Yihan Jin, Waqas Kamal, Steve J. Elston, Stephen M. Morris",
+        venue: "International Liquid Crystal Conference (ILCC 2024) — Conference Abstract",
+        year: 2024,
+        thumb: "",
+        links: {
+          abs:   "",
+          pdf:   "",
+          doi:   "",
+          html:  "",
+          code:  "",
+          bib:   "",
+          scholar: "https://scholar.google.com/scholar?q=Unravelling+Topological+Domains+in+a+Nematic+Liquid+Crystal+Pi+Cell"
+        }
+      },
+
+
+      /* ==================== 2023 ==================== */
+
+      {
+        title: "Controlling Topological Defects and Disclinations in Liquid Crystals Through Structured Polymerization",
+        authors: "Adithya Pradeep, Nathan Spiller, Yihan Jin, Waqas Kamal, Steve J. Elston, Stephen M. Morris",
+        venue: "Materials Research Society Fall Meeting (MRS 2023) — Conference Abstract",
+        year: 2023,
+        thumb: "",
+        links: {
+          abs:   "",
+          pdf:   "",
+          doi:   "",
+          html:  "",
+          code:  "",
+          bib:   "",
+          scholar: "https://scholar.google.com/scholar?q=Controlling+Topological+Defects+and+Disclinations+in+Liquid+Crystals+Through+Structured+Polymerization"
+        }
+      },
+
+      {
+        title: "67-4: Uniform Polycrystalline Si Films Obtained via the Fiber-laser-based Spot-Beam-Annealing Method",
+        authors: "Jayoung Park, Ruobing Song, Nikita Lisenko, Bonan Shen, Alexander Killips, Adithya P. Nair, James S. Im",
+        venue: "SID Symposium Digest of Technical Papers 54(1), 958–961",
         year: 2023,
         thumb: "/assets/SIDpaper.jpeg",
         links: {
           abs:   "",
           pdf:   "",
-          doi:   "",
+          doi:   "https://doi.org/10.1002/sdtp.16726",
           html:  "",
           code:  "",
           bib:   "",
           scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7aQmxwcAAAAJ&sortby=pubdate&citation_for_view=7aQmxwcAAAAJ:UeHWp8X0CEIC"
         }
       },
+
+
+      /* ==================== 2022 ==================== */
+
       {
-        title: "Fiber-Laser Processing of Si and IGZO Films for Advanced AMOLED Displays on Gen 8 Substrates",
-        authors: "James S Im, Ruobing Song, Jayoung Park, Nikita Lisenko, Bonan Shen, Alexander Killips, Adithya P Nair",
-        venue: "SID Symposium Digest of Technical Papers",
+        title: "48-3: Invited Paper: Fiber-Laser Processing of Si and IGZO Films for Advanced AMOLED Displays on Gen 8 Substrates",
+        authors: "James S. Im, Ruobing Song, Jayoung Park, Nikita Lisenko, Bonan Shen, Alexander Killips, Adithya P. Nair",
+        venue: "SID Symposium Digest of Technical Papers 53(1), 616–619",
         year: 2022,
         thumb: "/assets/SIDJamespaper.jpeg",
         links: {
           abs:   "",
           pdf:   "",
-          doi:   "",
+          doi:   "https://doi.org/10.1002/sdtp.15563",
           html:  "",
           code:  "",
           bib:   "",
           scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7aQmxwcAAAAJ&sortby=pubdate&citation_for_view=7aQmxwcAAAAJ:2osOgNQ5qMEC"
         }
       },
+
       {
-        title: "Composition design and nanoindentation studies on Mg-Ca-Zn metallic glass",
-        authors: "Yogesh Prabhu, S Vincent, Adithya Nair, Wan Kim, ES Park, Jatin Bhatt",
-        venue: "Metallurgical and Materials Transactions A",
+        title: "Composition Design and Nanoindentation Studies on Mg-Ca-Zn Metallic Glass",
+        authors: "Yogesh Prabhu, S. Vincent, Adithya Nair, Wan Kim, E. S. Park, Jatin Bhatt",
+        venue: "Metallurgical and Materials Transactions A 53(4), 1419–1429",
         year: 2022,
         thumb: "/assets/Materialtransaction.jpeg",
         links: {
           abs:   "",
           pdf:   "",
-          doi:   "",
+          doi:   "https://doi.org/10.1007/s11661-022-06602-8",
           html:  "",
           code:  "",
           bib:   "",
-          scholar: "https://scholar.google.com/citations?user=7aQmxwcAAAAJ"
+          scholar: "https://scholar.google.com/scholar?q=Composition+Design+and+Nanoindentation+Studies+on+Mg-Ca-Zn+Metallic+Glass"
         }
       },
+
       {
         title: "Fiber-laser crystallization of Si films for advanced displays via the spot-beam annealing method",
-        authors: "Ruobing Song, Jayoung Park, Nikita Lisenko, Bonan Shen, Alexander Killips, Adithya P Nair, Joshua Schoenly, Manuel Leonardo, Roger Dowd, James S Im",
-        venue: "Laser Applications in Microelectronic and Optoelectronic Manufacturing (LAMOM) XXVII",
+        authors: "Ruobing Song, Jayoung Park, Nikita Lisenko, Bonan Shen, Alexander Killips, Adithya P. Nair, Joshua Schoenly, Manuel Leonardo, Roger Dowd, James S. Im",
+        venue: "Proceedings of SPIE 11988, 1198808 — Laser Applications in Microelectronic and Optoelectronic Manufacturing (LAMOM) XXVII",
         year: 2022,
         thumb: "/assets/Ruopaper.jpeg",
         links: {
@@ -298,66 +449,85 @@
           html:  "",
           code:  "",
           bib:   "",
-          scholar: "https://scholar.google.com/citations?user=7aQmxwcAAAAJ"
+          scholar: "https://scholar.google.com/scholar?q=Fiber-laser+crystallization+of+Si+films+for+advanced+displays+via+the+spot-beam+annealing+method"
         }
       },
+
+
+      /* ==================== 2021 ==================== */
+
       {
         title: "Cu-Zr-Ti-Al metallic glass: Thermodynamic prediction, synthesis, and biocorrosion studies",
-        authors: "Yogesh Prabhu, S Vincent, S Manulal, Adithya Nair, Jatin Bhatt",
-        venue: "Physica B: Condensed Matter",
+        authors: "Yogesh Prabhu, S. Vincent, S. Manulal, Adithya Nair, Jatin Bhatt",
+        venue: "Physica B: Condensed Matter 609, 412918",
         year: 2021,
         thumb: "/assets/Yogeshpaper.jpeg",
         links: {
           abs:   "",
           pdf:   "",
-          doi:   "",
+          doi:   "https://doi.org/10.1016/j.physb.2021.412918",
           html:  "",
           code:  "",
           bib:   "",
-          scholar: "https://scholar.google.com/citations?user=7aQmxwcAAAAJ"
+          scholar: "https://scholar.google.com/scholar?q=Cu-Zr-Ti-Al+metallic+glass+Thermodynamic+prediction+synthesis+and+biocorrosion+studies"
         }
       },
+
+
+      /* ==================== 2020 ==================== */
+
       {
         title: "Corrosion characteristics of zinc coated SS304 stainless steel",
-        authors: "Adithya Pradeep Nair, Syed Arafat, S Vincent",
-        venue: "Materials Today: Proceedings",
+        authors: "Adithya Pradeep Nair, Syed Arafat, S. Vincent",
+        venue: "Materials Today: Proceedings 28, 1210–1215",
         year: 2020,
         thumb: "/assets/corrosionsspaper.jpeg",
         links: {
           abs:   "",
           pdf:   "",
-          doi:   "",
+          doi:   "https://doi.org/10.1016/j.matpr.2020.01.508",
           html:  "",
           code:  "",
           bib:   "",
-          scholar: "https://scholar.google.com/citations?user=7aQmxwcAAAAJ"
+          scholar: "https://scholar.google.com/scholar?q=Corrosion+characteristics+of+zinc+coated+SS304+stainless+steel"
         }
       },
+
+
+      /* ==================== 2019 ==================== */
+
       {
         title: "An experimental case study on corrosion characterization of Cu46Zr40Ti8.5Al5.5 metallic glass",
-        authors: "Adithya Nair, Yogesh Prabhu, Jasmitha Mendonca, WH Ryu, ES Park, Jatin Bhatt, S Vincent",
-        venue: "Journal of Non-Crystalline Solids",
+        authors: "Adithya Nair, Yogesh Prabhu, Jasmitha Mendonca, W. H. Ryu, E. S. Park, Jatin Bhatt, S. Vincent",
+        venue: "Journal of Non-Crystalline Solids 524, 119654",
         year: 2019,
         thumb: "/assets/firstpaper.jpeg",
         links: {
           abs:   "",
           pdf:   "",
-          doi:   "",
+          doi:   "https://doi.org/10.1016/j.jnoncrysol.2019.119654",
           html:  "",
           code:  "",
           bib:   "",
-          scholar: "https://scholar.google.com/citations?user=7aQmxwcAAAAJ"
+          scholar: "https://scholar.google.com/scholar?q=An+experimental+case+study+on+corrosion+characterization+of+Cu46Zr40Ti8.5Al5.5+metallic+glass"
         }
       }
+
     ];
 
+
     /* ---------- Renderer (do not edit) ---------- */
-    const chip = (label, url) => url ? `<a class="chip" href="${url}" target="_blank" rel="noopener">${label}</a>` : "";
+
+    const chip = (label, url) => url
+      ? `<a class="chip" href="${url}" target="_blank" rel="noopener">${label}</a>`
+      : "";
+
     const thumbEl = (src) => src
       ? `<img class="thumb" src="${src}" alt="">`
       : `<div class="thumb">fig</div>`;
 
     function pubCard(p){
+
       const buttons = [
         chip("ABS", p.links.abs),
         chip("BIB", p.links.bib),
@@ -382,18 +552,26 @@
     }
 
     document.getElementById("pub-list").innerHTML =
-      pubs.sort((a,b)=>b.year-a.year).map(pubCard).join("");
+      pubs.sort((a,b) => b.year-a.year).map(pubCard).join("");
+
 
     /* ---------- Dark-mode toggle (default dark) ---------- */
+
     const root = document.documentElement;
-    const btn  = document.getElementById('mode');
+    const btn = document.getElementById('mode');
     const saved = localStorage.getItem('mode') || 'dark';
-    if (saved === 'dark') root.classList.add('dark'); else root.classList.remove('dark');
+
+    if (saved === 'dark')
+      root.classList.add('dark');
+    else
+      root.classList.remove('dark');
 
     btn.onclick = () => {
       const d = root.classList.toggle('dark');
       localStorage.setItem('mode', d ? 'dark' : 'light');
     };
+
   </script>
+
 </body>
 </html>
