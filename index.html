@@ -1,83 +1,118 @@
 <!doctype html>
 <html lang="en" class="dark">
 <head>
+
 <meta charset="utf-8">
 <meta name="google-site-verification" content="_-54HvUqhQjV9QApTVCTO_HEFRrtXEKJfGqQlp4qJtQ" />
 <meta name="viewport" content="width=device-width,initial-scale=1">
+
 <title>Adithya Pradeep</title>
 
-<!-- Favicon (tab icon). Put these files in /assets/ -->
+<!-- Favicon -->
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
-<!-- Social preview (optional but helpful for link previews) -->
+<!-- Social preview -->
 <meta property="og:title" content="Adithya Pradeep">
-<meta property="og:description" content="Topology, soft matter, photonics. Topological defects, sub-Rayleigh imaging, PICs, optical neural networks.">
+<meta property="og:description" content="Topology, soft matter and photonics. Programmable torons, reconfigurable photonic materials, optical microscopy and photonic integrated circuits.">
 <meta property="og:image" content="assets/og-image.jpg">
 <meta property="og:type" content="website">
 
 <style>
+
   html{
-  scroll-behavior:smooth;
+    scroll-behavior:smooth;
   }
-  /* ---- theme variables (light + dark) ---- */
+
+  /* ---- Theme variables ---- */
+
   :root{
-    --bg:#ffffff; --fg:#141414; --muted:#6b6b6b; --link:#a200ff;
-    --card:#f6f6f6; --border:#eaeaea; --max:980px; --colR:330px;
+    --bg:#ffffff;
+    --fg:#141414;
+    --muted:#6b6b6b;
+    --link:#a200ff;
+    --card:#f6f6f6;
+    --border:#eaeaea;
+    --max:980px;
+    --colR:330px;
     --accent:#3b82f6;
   }
+
   :root.dark{
-    --bg:#0f0f12; --fg:#eaeaea; --muted:#a0a0a0; --link:#caa6ff;
-    --card:#17171f; --border:#2a2a35;
+    --bg:#0f0f12;
+    --fg:#eaeaea;
+    --muted:#a0a0a0;
+    --link:#caa6ff;
+    --card:#17171f;
+    --border:#2a2a35;
     --accent:#60a5fa;
   }
 
-  *{box-sizing:border-box}
+  *{
+    box-sizing:border-box;
+  }
+
   body{
     margin:0;
     background:var(--bg);
     color:var(--fg);
-    font:16px/1.65 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif
+    font:16px/1.65 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
   }
-  a{color:var(--link);text-decoration:none}
+
+  a{
+    color:var(--link);
+    text-decoration:none;
+  }
+
   .container{
-  max-width:var(--max);
-  margin:0 auto;
-  padding:90px 24px 24px;
-}
-  /* top nav */
- /* ===== Top navigation bar ===== */
-.top{
-  position:fixed;
-  top:0;
-  left:0;
-  width:100%;
-  height:60px;
-  background:var(--bg);
-  border-bottom:1px solid var(--border);
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  gap:28px;
-  z-index:1000;
-  backdrop-filter: blur(10px);
-}
+    max-width:var(--max);
+    margin:0 auto;
+    padding:90px 24px 24px;
+  }
 
-.top a{
-  font-size:18px;
-  color:var(--link);
-  opacity:0.9;
-}
+  /* ===== Top navigation bar ===== */
 
-.top a:hover{
-  opacity:1;
-}
+  .top{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:60px;
+    background:var(--bg);
+    border-bottom:1px solid var(--border);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:28px;
+    z-index:1000;
+    backdrop-filter:blur(10px);
+  }
 
-  /* layout */
-  .grid{display:grid;grid-template-columns:1fr var(--colR);gap:28px;align-items:start}
-  main{min-width:0}
+  .top a{
+    font-size:18px;
+    color:var(--link);
+    opacity:0.9;
+  }
 
-  /* cards */
+  .top a:hover{
+    opacity:1;
+  }
+
+  /* Layout */
+
+  .grid{
+    display:grid;
+    grid-template-columns:1fr var(--colR);
+    gap:28px;
+    align-items:start;
+  }
+
+  main{
+    min-width:0;
+  }
+
+  /* Cards */
+
   .card{
     background:var(--card);
     border:1px solid var(--border);
@@ -85,17 +120,52 @@
     padding:14px;
   }
 
-  /* typography */
-  h1{font-size:36px;line-height:1.2;margin:0 0 6px}
-  h1 b{font-weight:800}
-  h2{font-size:22px;margin:26px 0 10px}
-  .note{font-style:italic;color:var(--muted);margin:6px 0 14px}
-  .motto{color:var(--muted);margin:2px 0 10px}
-  .small{font-size:14px;color:var(--muted)}
-  .lead{margin:10px 0 0}
-  footer{margin:36px 0 10px;text-align:center;color:var(--muted);font-size:14px}
+  /* Typography */
 
-  /* sidebar portrait */
+  h1{
+    font-size:36px;
+    line-height:1.2;
+    margin:0 0 6px;
+  }
+
+  h1 b{
+    font-weight:800;
+  }
+
+  h2{
+    font-size:22px;
+    margin:26px 0 10px;
+  }
+
+  .note{
+    font-style:italic;
+    color:var(--muted);
+    margin:6px 0 14px;
+  }
+
+  .motto{
+    color:var(--muted);
+    margin:2px 0 10px;
+  }
+
+  .small{
+    font-size:14px;
+    color:var(--muted);
+  }
+
+  .lead{
+    margin:10px 0 0;
+  }
+
+  footer{
+    margin:36px 0 10px;
+    text-align:center;
+    color:var(--muted);
+    font-size:14px;
+  }
+
+  /* Sidebar portrait */
+
   .avatar{
     width:100%;
     border-radius:12px;
@@ -106,20 +176,30 @@
     margin-bottom:12px;
   }
 
-  /* sidebar links */
-  .links a{display:block;margin:6px 0}
-  .links .muted{color:var(--muted)}
+  /* Sidebar links */
 
-  /* Experience list (like her) */
+  .links a{
+    display:block;
+    margin:6px 0;
+  }
+
+  .links .muted{
+    color:var(--muted);
+  }
+
+  /* Experience timeline */
+
   .vlist{
     border-left:2px solid var(--accent);
     padding-left:14px;
     margin-top:10px;
   }
+
   .vitem{
     position:relative;
     padding:10px 0;
   }
+
   .vitem::before{
     content:"";
     position:absolute;
@@ -130,13 +210,18 @@
     border-radius:999px;
     background:var(--accent);
   }
-  .vtitle{font-weight:750}
+
+  .vtitle{
+    font-weight:750;
+  }
+
   .vmeta{
     color:var(--muted);
     font-size:14px;
     margin-left:6px;
     white-space:nowrap;
   }
+
   .vdesc{
     color:var(--muted);
     font-size:14px;
@@ -144,25 +229,45 @@
   }
 
   /* Sidebar scrolling news */
-  .news-wrap{margin-top:14px}
-  .news-title{font-weight:750;margin:0 0 8px}
+
+  .news-wrap{
+    margin-top:14px;
+  }
+
+  .news-title{
+    font-weight:750;
+    margin:0 0 8px;
+  }
+
   .news{
     border:1px solid var(--border);
     border-radius:12px;
     padding:10px;
     background:rgba(0,0,0,0.00);
-    max-height:240px;         /* makes it scroll like you want */
+    max-height:240px;
     overflow-y:auto;
   }
-  .news::-webkit-scrollbar{width:10px}
-  .news::-webkit-scrollbar-thumb{background:var(--border);border-radius:999px}
+
+  .news::-webkit-scrollbar{
+    width:10px;
+  }
+
+  .news::-webkit-scrollbar-thumb{
+    background:var(--border);
+    border-radius:999px;
+  }
+
   .news-item{
     padding:10px 10px 10px 12px;
     border-radius:10px;
     border:1px solid transparent;
     position:relative;
   }
-  .news-item + .news-item{margin-top:8px}
+
+  .news-item + .news-item{
+    margin-top:8px;
+  }
+
   .news-item::before{
     content:"";
     position:absolute;
@@ -174,199 +279,584 @@
     border-radius:999px;
     opacity:0.85;
   }
-  .news-date{font-size:13px;color:var(--muted);margin-bottom:4px}
-  .news-text{font-size:14px;color:var(--fg)}
-  .news-text a{color:var(--link)}
+
+  .news-date{
+    font-size:13px;
+    color:var(--muted);
+    margin-bottom:4px;
+  }
+
+  .news-text{
+    font-size:14px;
+    color:var(--fg);
+  }
+
+  .news-text a{
+    color:var(--link);
+  }
 
   @media (max-width:860px){
-    .grid{grid-template-columns:1fr}
-    .top{justify-content:flex-start}
-    .news{max-height:260px}
+
+    .grid{
+      grid-template-columns:1fr;
+    }
+
+    .top{
+      justify-content:flex-start;
+    }
+
+    .news{
+      max-height:260px;
+    }
   }
+
 </style>
 </head>
 
 <body>
+
 <div class="container">
-<div class="top">
-  <a href="#about">About</a>
-  <a href="#experience">Experience</a>
-  <a href="publications.html">Publications</a>
-  <a href="projects.html">Projects</a>
-  <a href="contact.html">Contact</a>
-  <button class="toggle" id="mode">☾/☀</button>
-</div>
+
+  <!-- Navigation -->
+
+  <div class="top">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="publications.html">Publications</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+    <button class="toggle" id="mode">☾/☀</button>
+  </div>
 
   <div class="sep"></div>
 
   <div class="grid">
-    <!-- main column -->
+
+    <!-- ================= MAIN COLUMN ================= -->
+
     <main>
+
+      <!-- ================= ABOUT ================= -->
+
       <section id="about">
+
         <h1><b>Adithya Pradeep</b></h1>
-        <p class="motto">Motto – Research on cool stuff.</p>
-        <p class="note">This webpage is under active construction.</p>
+
+        <p class="motto">
+          Motto – Research on cool stuff.
+        </p>
 
         <p class="lead">
-          I work at the intersection of <b>topology</b>, <b>soft matter</b>, and <b>photonics</b>, using ideas from
-          <b>group theory</b> and <b>quantum field theory</b> to model and control complex optical textures.
-          My recent focus includes <b>topological defects</b> in liquid crystals, <b>sub-Rayleigh imaging</b> via coherence and speckle engineering,
-          and photonic integrated circuits enabling programmable functionality, including <b>optical neural networks</b>.
-          I love theory, but I need to prove it with experiments and simulations 🔬😀.
+          I work at the intersection of <b>topology</b>,
+          <b>soft matter</b>, and <b>photonics</b>, with a
+          particular interest in how topological structures
+          can be engineered to give rise to new optical
+          functionalities. My research draws on ideas from
+          <b>group theory</b>, <b>quantum field theory</b>,
+          and continuum physics, combining theoretical
+          modelling, numerical simulations, and experiments.
         </p>
 
         <p>
-          <b>Currently:</b> University of Oxford (Soft Matter Photonics Group); projects on topology, defects, photonic integrated circuits,
-          holographic microscopy, smart windows, and blue-phase devices.<br>
-          <b>Previously:</b> Columbia University (Applied Physics and Applied Mathematics); projects on thin-film transistors,
-          laser-annealed phase transitions, and racetrack memory concepts. Earlier work includes structural materials, metallic glasses, and corrosion.
+          I recently passed my doctoral viva in
+          <b>Engineering Science at the University of Oxford</b>,
+          where I worked in the <b>Soft Matter Photonics Group</b>
+          under the supervision of Prof. Stephen M. Morris
+          and Prof. Steve J. Elston.
+
+          My DPhil thesis,
+          <i>Engineering Topology in Nematic and Chiral
+          Nematic Liquid Crystals</i>, explores the creation,
+          manipulation, and stabilisation of topological
+          structures in liquid crystals.
         </p>
+
+        <p>
+          My recent research includes
+          <b>programmable topological torons</b>,
+          <b>polymer-stabilised topological domains</b>,
+          and <b>reconfigurable photonic structures</b>
+          using hybrid one- and two-photon polymerisation.
+
+          I am also interested in quantitative phase imaging
+          and holographic microscopy, sub-Rayleigh imaging
+          through coherence and speckle engineering, and
+          photonic integrated circuits, including their
+          applications in <b>optical neural networks</b>.
+        </p>
+
+        <p>
+          <b>Previously:</b> Columbia University
+          (Applied Physics and Applied Mathematics),
+          where I worked on thin-film transistors,
+          laser-induced phase transitions, and racetrack
+          memory concepts.
+
+          My earlier work includes structural materials,
+          metallic glasses, and corrosion.
+        </p>
+
+        <p>
+          I love theory, but I need to put it to the test
+          through experiments and simulations 🔬😀.
+        </p>
+
       </section>
 
+
+      <!-- ================= EXPERIENCE ================= -->
+
       <section id="experience">
+
         <h2>Experience</h2>
 
         <div class="vlist">
-          <div class="vitem">
-            <div>
-              <span class="vtitle">Teaching Assistant, University of Oxford</span>
-              <span class="vmeta">Nov 2022 to present</span>
-            </div>
-            <div class="vdesc">
-              First-year lab on microcontroller systems, embedded C, instrumentation, and debugging workflows.
-            </div>
-          </div>
 
           <div class="vitem">
+
             <div>
-              <span class="vtitle">Teaching Assistant, Columbia University</span>
-              <span class="vmeta">Jan 2022 to May 2022</span>
+              <span class="vtitle">
+                Teaching Assistant, University of Oxford
+              </span>
+
+              <span class="vmeta">
+                Nov 2022 to present
+              </span>
             </div>
+
             <div class="vdesc">
-              Mechanics of materials, tensors, elastic waves, plasticity, fracture, and fatigue.
+              First-year lab on microcontroller systems,
+              embedded C, instrumentation, and debugging
+              workflows.
             </div>
+
           </div>
 
+
           <div class="vitem">
+
             <div>
-              <span class="vtitle">Science Undergraduate Laboratory Intern, Princeton</span>
-              <span class="vmeta">Jun 2020 to Jul 2020</span>
+              <span class="vtitle">
+                Teaching Assistant, Columbia University
+              </span>
+
+              <span class="vmeta">
+                Jan 2022 to May 2022
+              </span>
             </div>
+
+            <div class="vdesc">
+              Mechanics of materials, tensors, elastic waves,
+              plasticity, fracture, and fatigue.
+            </div>
+
+          </div>
+
+
+          <div class="vitem">
+
+            <div>
+              <span class="vtitle">
+                Science Undergraduate Laboratory Intern, Princeton
+              </span>
+
+              <span class="vmeta">
+                Jun 2020 to Jul 2020
+              </span>
+            </div>
+
             <div class="vdesc">
               Tokamak and plasma modelling and analysis.
             </div>
+
           </div>
 
-          <div class="vitem">
-            <div>
-              <span class="vtitle">Research Intern, Seoul National University</span>
-              <span class="vmeta">Aug 2019 to Jan 2020</span>
-            </div>
-            <div class="vdesc">
-              Metallic glasses and high entropy alloys, composite design, and applied ML for materials discovery.
-            </div>
-          </div>
 
           <div class="vitem">
+
             <div>
-              <span class="vtitle">Student Intern, BITS Pilani</span>
-              <span class="vmeta">Aug 2016 to Jun 2020</span>
+              <span class="vtitle">
+                Research Intern, Seoul National University
+              </span>
+
+              <span class="vmeta">
+                Aug 2019 to Jan 2020
+              </span>
             </div>
+
             <div class="vdesc">
-              Research projects spanning corrosion, thermodynamic modelling of glasses, and engineering design projects.
+              Metallic glasses and high entropy alloys,
+              composite design, and applied machine learning
+              for materials discovery.
             </div>
+
           </div>
 
+
           <div class="vitem">
+
             <div>
-              <span class="vtitle">Intern, NPCC Engineering Pvt. Limited</span>
-              <span class="vmeta">Jun 2017 to Aug 2017</span>
+              <span class="vtitle">
+                Student Intern, BITS Pilani
+              </span>
+
+              <span class="vmeta">
+                Aug 2016 to Jun 2020
+              </span>
             </div>
+
             <div class="vdesc">
-              Pressure vessel static design exposure and ASME Section VIII workflows.
+              Research projects spanning corrosion,
+              thermodynamic modelling of glasses,
+              and engineering design projects.
             </div>
+
           </div>
+
+
+          <div class="vitem">
+
+            <div>
+              <span class="vtitle">
+                Intern, NPCC Engineering Pvt. Limited
+              </span>
+
+              <span class="vmeta">
+                Jun 2017 to Aug 2017
+              </span>
+            </div>
+
+            <div class="vdesc">
+              Pressure vessel static design exposure
+              and ASME Section VIII workflows.
+            </div>
+
+          </div>
+
         </div>
+
       </section>
 
-      <footer>© 2025 Adithya Pradeep</footer>
+      <footer>© 2026 Adithya Pradeep</footer>
+
     </main>
 
-    <!-- right sidebar -->
+
+    <!-- ================= RIGHT SIDEBAR ================= -->
+
     <aside class="sidebar">
+
       <div class="card">
+
+        <!-- Profile photograph -->
+
         <img
           class="avatar"
           src="assets/WhatsApp%20Image%202025-10-05%20at%2016.56.34.jpeg"
           alt="Adithya portrait"
         >
 
+        <!-- Contact and professional links -->
+
         <div class="small links">
-          <div class="muted">Oxford • London</div>
-          <a href="mailto:adithyapn15@gmail.com">adithyapn15@gmail.com</a>
-          <a href="https://scholar.google.com/citations?user=7aQmxwcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
-          <a href="https://www.linkedin.com/in/adithya-nair15" target="_blank" rel="noopener">LinkedIn</a>
-          <div class="muted"></div>
+
+          <div class="muted">
+            Oxford • London
+          </div>
+
+          <a href="mailto:adithyapn15@gmail.com">
+            adithyapn15@gmail.com
+          </a>
+
+          <a href="https://scholar.google.com/citations?user=7aQmxwcAAAAJ&hl=en"
+             target="_blank" rel="noopener">
+            Google Scholar
+          </a>
+
+          <a href="https://www.linkedin.com/in/adithya-nair15"
+             target="_blank" rel="noopener">
+            LinkedIn
+          </a>
+
         </div>
 
-    
-        <!-- Scrolling news below photo and links -->
-<div class="news-wrap">
-  <div class="news-title">News</div>
 
-  <div class="news" aria-label="News feed">
-    <div class="news-item">
-      <div class="news-date">2026</div>
-      <div class="news-text">
-        New preprint on topology:
-        <a href="https://arxiv.org/abs/2603.09050" target="_blank" rel="noopener">
-          Field-Programmable Topological Torons in Chiral Nematic Liquid Crystals
-        </a>.
-      </div>
-    </div>
+        <!-- ================= NEWS SECTION ================= -->
 
-    <div class="news-item">
-      <div class="news-date">2026</div>
-      <div class="news-text">
-        New paper in <i>Small Methods</i>:
-        <a href="https://onlinelibrary.wiley.com/doi/10.1002/smtd.202501892" target="_blank" rel="noopener">
-          From Millimeters to Microns: A Hybrid Strategy for Reconfigurable Liquid-Crystal Patterning
-        </a>.
-      </div>
-    </div>
+        <div class="news-wrap">
 
-    <div class="news-item">
-      <div class="news-date">2026</div>
-      <div class="news-text">
-        Paper released in <i>Optica Continuum</i>:
-        <a href="https://opg.optica.org/optcon/fulltext.cfm?uri=optcon-5-2-518" target="_blank" rel="noopener">
-          Gap-controlled photonic coupling in femtosecond laser-written waveguide interconnections
-        </a>.
-      </div>
-    </div>
+          <div class="news-title">News</div>
 
-    <div class="news-item">
-      <div class="news-date">2025</div>
-      <div class="news-text">
-        Best Paper Award for <i>Termination Control Between Collinear Segments in 3D Laser-written Photonic Circuits</i>,
-        Optica Laser Congress 2025, Prague, Czech Republic, 19 to 23 October 2025.
+          <div class="news" aria-label="News feed">
+
+
+            <!-- DPhil viva -->
+
+            <div class="news-item">
+
+              <div class="news-date">
+                8 December 2026
+              </div>
+
+              <div class="news-text">
+                <b>Passed my DPhil viva at the University
+                of Oxford!</b>
+
+                My thesis is entitled
+                <i>Engineering Topology in Nematic and
+                Chiral Nematic Liquid Crystals</i>.
+              </div>
+
+            </div>
+
+
+            <!-- Cambridge invited seminar -->
+
+            <div class="news-item">
+
+              <div class="news-date">
+                19 October 2026
+              </div>
+
+              <div class="news-text">
+                Invited seminar at the
+                <b>University of Cambridge</b>,
+                hosted by Prof. Akshay Rao:
+
+                <i>Engineering Topology in Liquid Crystals:
+                From Programmable Torons to Reconfigurable
+                Photonics</i>.
+              </div>
+
+            </div>
+
+
+            <!-- ACS paper on torons -->
+
+            <div class="news-item">
+
+              <div class="news-date">
+                September 2026
+              </div>
+
+              <div class="news-text">
+                Our paper on programmable torons has
+                been published in
+                <i>ACS Applied Materials &amp; Interfaces</i>:
+
+                <a href="https://doi.org/10.1021/acsami.6c10672"
+                   target="_blank" rel="noopener">
+                  Field-Programmable Topological Torons
+                  in Chiral Nematic Liquid Crystals
+                </a>.
+              </div>
+
+            </div>
+
+
+            <!-- ACS paper on cholesteric pixels -->
+
+            <div class="news-item">
+
+              <div class="news-date">
+                April 2026
+              </div>
+
+              <div class="news-text">
+                New paper in
+                <i>ACS Applied Materials &amp; Interfaces</i>:
+
+                <a href="https://doi.org/10.1021/acsami.6c02375"
+                   target="_blank" rel="noopener">
+                  Inkjet-Printed Cholesteric Liquid Crystal
+                  Pixels with Frequency-Addressable Optical
+                  Memory for Energy-Efficient Reflective Displays
+                </a>.
+              </div>
+
+            </div>
+
+
+            <!-- Small Methods paper -->
+
+            <div class="news-item">
+
+              <div class="news-date">
+                February 2026
+              </div>
+
+              <div class="news-text">
+                New paper in <i>Small Methods</i>:
+
+                <a href="https://doi.org/10.1002/smtd.202501892"
+                   target="_blank" rel="noopener">
+                  From Millimeters to Microns:
+                  A Hybrid Strategy for Reconfigurable
+                  Liquid-Crystal Patterning
+                </a>.
+              </div>
+
+            </div>
+
+
+            <!-- Optics Continuum paper -->
+
+            <div class="news-item">
+
+              <div class="news-date">
+                January 2026
+              </div>
+
+              <div class="news-text">
+                New paper in <i>Optics Continuum</i>:
+
+                <a href="https://doi.org/10.1364/OPTCON.585237"
+                   target="_blank" rel="noopener">
+                  Gap-controlled photonic coupling in
+                  femtosecond laser-written waveguide
+                  interconnections
+                </a>.
+              </div>
+
+            </div>
+
+
+            <!-- Dyes and Pigments paper -->
+
+            <div class="news-item">
+
+              <div class="news-date">
+                January 2026
+              </div>
+
+              <div class="news-text">
+                New paper in <i>Dyes and Pigments</i>:
+
+                <a href="https://doi.org/10.1016/j.dyepig.2025.113145"
+                   target="_blank" rel="noopener">
+                  Operating temperature control in push-pull
+                  azobenzene-doped liquid crystal light-driven
+                  devices via a UV absorber
+                </a>.
+              </div>
+
+            </div>
+
+
+            <!-- Advanced Functional Materials paper -->
+
+            <div class="news-item">
+
+              <div class="news-date">
+                2025
+              </div>
+
+              <div class="news-text">
+                New paper in
+                <i>Advanced Functional Materials</i>:
+
+                <a href="https://doi.org/10.1002/adfm.202512550"
+                   target="_blank" rel="noopener">
+                  Locking Metastable Topological Domains
+                  in Nematic Liquid Crystal Pi Cells
+                </a>.
+              </div>
+
+            </div>
+
+
+            <!-- Advanced Optical Materials paper -->
+
+            <div class="news-item">
+
+              <div class="news-date">
+                2025
+              </div>
+
+              <div class="news-text">
+                New paper in
+                <i>Advanced Optical Materials</i>:
+
+                <a href="https://doi.org/10.1002/adom.202501586"
+                   target="_blank" rel="noopener">
+                  Advanced Image-Integrated Smart Windows
+                  using Printed Electrochromic
+                  Polymer-Dispersed Liquid Crystal Droplets
+                </a>.
+              </div>
+
+            </div>
+
+
+            <!-- Best Paper Award -->
+
+            <div class="news-item">
+
+              <div class="news-date">
+                October 2025
+              </div>
+
+              <div class="news-text">
+                <b>Best Paper Award</b> for
+
+                <i>
+                  <a href="https://doi.org/10.1364/ASSL.2025.JW2A.5"
+                     target="_blank" rel="noopener">
+                    Termination Control Between Collinear
+                    Segments in 3D Laser-written Photonic
+                    Circuits
+                  </a>
+                </i>,
+
+                Optica Laser Congress 2025,
+                Prague, Czech Republic,
+                19 to 23 October 2025.
+              </div>
+
+            </div>
+
+
+          </div>
+
+        </div>
+
       </div>
-    </div>
+
+    </aside>
+
   </div>
+
 </div>
 
+
+<!-- ================= DARK MODE SCRIPT ================= -->
+
 <script>
-  // Dark mode toggle (defaults to dark)
+
   const root = document.documentElement;
-  const btn  = document.getElementById('mode');
+  const btn = document.getElementById('mode');
+
   const saved = localStorage.getItem('mode') || 'dark';
-  if (saved === 'dark') { root.classList.add('dark'); }
-  else { root.classList.remove('dark'); }
+
+  if (saved === 'dark'){
+    root.classList.add('dark');
+  }
+  else{
+    root.classList.remove('dark');
+  }
 
   btn.onclick = () => {
+
     const dark = root.classList.toggle('dark');
-    localStorage.setItem('mode', dark ? 'dark' : 'light');
+
+    localStorage.setItem(
+      'mode',
+      dark ? 'dark' : 'light'
+    );
+
   };
+
 </script>
+
 </body>
 </html>
